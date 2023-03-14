@@ -5,3 +5,7 @@ Model — View — ViewModel (MVVM) is the industry-recognized software architec
 The separate code layers of MVVM are:
 
 Model: This layer is responsible for the abstraction of the data sources. Model and ViewModel work together to get and save the data. View: The purpose of this layer is to inform the ViewModel about the user’s action. This layer observes the ViewModel and does not contain any kind of application logic. **ViewModel: **It exposes those data streams which are relevant to the View. Moreover, it serves as a link between the Model and the View.
+
+Open Xcode and click on create a new Xcode project -> Select platform as iOS, application as App, and hit the next button.
+<img width="731" alt="Screenshot 2023-03-14 at 9 11 09 PM" src="https://user-images.githubusercontent.com/1469520/225055657-1aebe591-f58a-4c48-941a-b75f5f8b7ec8.png">
+Given the product name which is nothing but the project name. Hit next your project is created.
