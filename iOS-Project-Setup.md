@@ -8,4 +8,5 @@ Model: This layer is responsible for the abstraction of the data sources. Model 
 
 Open Xcode and click on create a new Xcode project -> Select platform as iOS, application as App, and hit the next button.
 <img width="731" alt="Screenshot 2023-03-14 at 9 11 09 PM" src="https://user-images.githubusercontent.com/1469520/225055657-1aebe591-f58a-4c48-941a-b75f5f8b7ec8.png">
-Given the product name which is nothing but the project name. Hit next your project is created.
+
+Give the product name which is nothing but the project name. Hit next your project is created.
