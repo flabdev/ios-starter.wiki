@@ -32,4 +32,12 @@ APIManager
 
 <img width="887" alt="Screenshot 2023-03-15 at 2 08 18 PM" src="https://user-images.githubusercontent.com/1469520/225253345-5cfe5542-2238-4d8e-afdf-0af0cfd3f4a4.png">
 
-Created a sample get method to fetch the card details, where we have used **UtilitiesManager** method **loadDecoderObject** to decode the response data and parse in the model object.
+Created a sample get method to fetch the card details, where we have used the **UtilitiesManager** method **loadDecoderObject** to decode the response data and parse it in the model object.
+
+URLEndpoints
+
+<img width="793" alt="Screenshot 2023-03-15 at 2 12 01 PM" src="https://user-images.githubusercontent.com/1469520/225254316-a83f3b79-c7e1-4919-9c3c-3cc2e1f60287.png">
+
+
+
+
