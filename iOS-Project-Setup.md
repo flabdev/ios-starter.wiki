@@ -39,5 +39,10 @@ URLEndpoints
 <img width="793" alt="Screenshot 2023-03-15 at 2 12 01 PM" src="https://user-images.githubusercontent.com/1469520/225254316-a83f3b79-c7e1-4919-9c3c-3cc2e1f60287.png">
 
 
+We have an Endpoint struct, which has a path and query items. With endpoint extension, we are generating the URL for the app which a scheme, host, path, and query item. Check **getCards** variable and how we have constructed the URL in the same way we need to create the other endpoints. If you have parameters or queries param add them to the URL then you can do like this 
+
+`static func cardSummary(withSymbol symbol: String) -> Self {
+       Endpoint(path: "cards/v2/get-summary",queryItems: [URLQueryItem(name: "symbol", value: symbol),
+                                                           URLQueryItem(name: "region", value: "US")])`
 
 
