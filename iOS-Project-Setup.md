@@ -10,3 +10,12 @@ Open Xcode and click on create a new Xcode project -> Select platform as iOS, ap
 <img width="731" alt="Screenshot 2023-03-14 at 9 11 09 PM" src="https://user-images.githubusercontent.com/1469520/225055657-1aebe591-f58a-4c48-941a-b75f5f8b7ec8.png">
 
 Give the product name which is nothing but the project name. Hit next your project is created.
+
+In this current project, we are using the mock API (https://mocki.io/v1/e93144a0-0c50-4cb4-b13b-f031613fe61e?) which will return a list of card details.
+
+Below is the fo
+<img width="301" alt="Screenshot 2023-03-15 at 1 56 20 PM" src="https://user-images.githubusercontent.com/1469520/225251178-87c50af5-3c4d-49ed-a4e2-f8140c395a86.png">
+lder structure is created 
+
+
+
