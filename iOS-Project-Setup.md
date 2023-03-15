@@ -28,4 +28,8 @@ API services
 It's a generic API service call for POST and GET 
 
 
+APIManager
 
+<img width="887" alt="Screenshot 2023-03-15 at 2 08 18 PM" src="https://user-images.githubusercontent.com/1469520/225253345-5cfe5542-2238-4d8e-afdf-0af0cfd3f4a4.png">
+
+Created a sample get method to fetch the card details, where we have used **UtilitiesManager** method **loadDecoderObject** to decode the response data and parse in the model object.
