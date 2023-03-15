@@ -13,9 +13,12 @@ Give the product name which is nothing but the project name. Hit next your proje
 
 In this current project, we are using the mock API (https://mocki.io/v1/e93144a0-0c50-4cb4-b13b-f031613fe61e?) which will return a list of card details.
 
-Below is the fo
+Below is the folder structure is created 
+
 <img width="301" alt="Screenshot 2023-03-15 at 1 56 20 PM" src="https://user-images.githubusercontent.com/1469520/225251178-87c50af5-3c4d-49ed-a4e2-f8140c395a86.png">
-lder structure is created 
+
+
+
 
 
 
