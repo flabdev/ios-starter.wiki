@@ -18,7 +18,14 @@ Below is the folder structure
 <img width="301" alt="Screenshot 2023-03-15 at 1 56 20 PM" src="https://user-images.githubusercontent.com/1469520/225251178-87c50af5-3c4d-49ed-a4e2-f8140c395a86.png">
 
 
+**APIServices** 
+Consists of API services, APIManager, URLEndpoints
 
+API services
+
+<img width="1203" alt="Screenshot 2023-03-15 at 2 04 51 PM" src="https://user-images.githubusercontent.com/1469520/225252441-f88df9ad-8233-4ac1-86b6-98d1f34cf861.png">
+
+It's a generic API service call for POST and GET 
 
 
 
