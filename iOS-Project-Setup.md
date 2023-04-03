@@ -45,4 +45,34 @@ We have an Endpoint struct, which has a path and query items. With endpoint exte
        Endpoint(path: "cards/v2/get-summary",queryItems: [URLQueryItem(name: "symbol", value: symbol),
                                                            URLQueryItem(name: "region", value: "US")])`
 
+Extension
+All the project-related extensions should be created in this folder. Currently, this folder contains TimeZone, Encodable and DateFormatter extensions created. 
+
+Logger: 
+
+ `// lowest priority - log generally unimportant`
+    `func verbose(_ message: @autoclosure () -> String, module: String = "") {`
+        `log(level: .verbose, message: message(), module: module)`
+    `}`
+    
+    `// lowest priority - log which help during debugging`
+    `func debug(_ message: @autoclosure () -> String, module: String = "") {`
+        `log(level: .debug, message: message(), module: module)`
+    `}`
+    
+    `// normal priority - log which you are really interested however they are not an issue or error`
+    `func info(_ message: @autoclosure () -> String, module: String = "") {`
+        `log(level: .info, message: message(), module: module)`
+    `}`
+    
+    `// high priority - log which may cause big trouble soon`
+    `func warning(_ message: @autoclosure () -> String, module: String = "") {`
+        `log(level: .warning, message: message(), module: module)`
+    `}`
+    
+    `// highest priority - log which will keep you awake at night`
+    `func error(_ message: @autoclosure () -> String, module: String = "") {`
+        `log(level: .error, message: message(), module: module)`
+    `}`
+    
 
