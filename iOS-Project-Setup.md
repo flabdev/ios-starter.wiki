@@ -75,4 +75,24 @@ Logger:
         `log(level: .error, message: message(), module: module)`
     `}`
     
+Utilities: All the project-related Utilities should be kept in this folder.
+
+CardsViewModel: All the business login will be perform in ViewModel
+<img width="507" alt="Screenshot 2023-04-03 at 12 56 31 PM" src="https://user-images.githubusercontent.com/1469520/229440266-8a8220d0-c0eb-4aa4-9461-bed8ff5e91fb.png">
+
+We have declared the protocol methods to update the ViewController 
+`protocol CardsViewModelDelegate {
+    func failStatus()
+    func refreshData()
+}`
+
+
+var bindViewModelToController : (() -> Void) = {} -> it's a bind view that will update the UI once the data is assigned to 
+`private(set) var cardModel: CardModel? {
+        didSet {
+            self.bindViewModelToController()
+        }
+    }
+    `
+
 
